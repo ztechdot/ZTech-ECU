@@ -101,40 +101,10 @@ USB. The goal is an affordable, simple, reproducible ECU for hobbyists and enthu
 
 <sub>Hall = Hall-effect sensor · VR = variable reluctance · NTC = negative-temperature-coefficient thermistor</sub>
 
-## 🛠️ Building & Flashing
-
-### Requirements
-- [Microchip Studio 7](https://www.microchip.com/en-us/tools-resources/develop/microchip-studio) (AVR-GCC toolchain included)
-- Atmel DFU bootloader on the ATmega32U4 (factory default)
-
-### Flash via USB (DFU)
-1. Hold **BOOT**, press and release **RESET**, then release **BOOT**
-2. The device shows up as *ATmega32U4* (DFU) in the Device Manager
-3. Flash with the tool **Atmel Mega DFU**
-
-> [!WARNING]
-> **Don't flash via ISP.** Programming over ISP erases the whole chip, bootloader included.
-> Enter bootloader mode only via the BOOT button. If the bootloader gets lost, restore it once
-> via ISP and set the lock bits to `0xEF`.
-
-### First Start
-After a firmware update with a new EEPROM layout version, the ECU loads default values.
-Connect TunerStudio/VETuner, **use the values from your project**, and burn them to the ECU.
-
-## 📊 TunerStudio/VETuner Setup
-
-1. Create a new project and select `mainController.ini` as the ECU definition
-2. Connect via the ECU's USB COM port, or via Bluetooth after pairing **"ZTech ECU"**
-3. Calibrate the throttle: **Tools → Calibrate TPS**
-4. Set up the trigger wheel under **Base → Trigger / Crankshaft**
-5. Set the oil pump (ratio, oil per stroke, pump data) under **Fuel → Oil Pump (2-stroke)**
+## 📊 Tuning
 
 - Link to TunerStudio www.tunerstudio.com
 - Link to VETuner https://vetuner.co.uk/
-
-## 📖 Documentation
-
-Full documentation coming soon.
 
 ## 🔒 Usage and Contributions
 
