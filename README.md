@@ -1,7 +1,7 @@
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="logo_dark.png">
-    <source media="(prefers-color-scheme: light)" srcset="logo_light.png">
+    <source media="(prefers-color-scheme: dark)" srcset="logodot_dark.png">
+    <source media="(prefers-color-scheme: light)" srcset="logodot_light.png">
     <img alt="Z TECH." src="logo_light.png" width="200">
   </picture>
   <h2>Engine Control Unit</h2>
